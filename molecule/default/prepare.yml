@@ -7,6 +7,7 @@
   roles:
     - role: robertdebock.bootstrap
     - role: robertdebock.core_dependencies
+    - role: robertdebock.epel
     - role: robertdebock.cron
     - role: robertdebock.logrotate
       logrotate_entries:
