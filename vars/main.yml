@@ -18,6 +18,9 @@ _spamassassin_service:
   Debian-24:
     name: spamd
     state: started
+  Debian-26:
+    name: spamd
+    state: started
   Debian-12:
     # A timer would not be idempotent for starting, so omit the state, just enable it.
     name: spamassassin-maintenance
